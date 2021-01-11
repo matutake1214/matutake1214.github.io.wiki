@@ -1,0 +1,1 @@
+![](https://www.google.co.jp/url?sa=i&url=https%3A%2F%2Fjp.techcrunch.com%2F2016%2F05%2F17%2F20160510please-dont-learn-to-code%2F&psig=AOvVaw1yM2xF0_Gk25I_WZCrARm-&ust=1610446266300000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIDpvoLSk-4CFQAAAAAdAAAAABAD)Welcome to the matutake1214.github.io wiki!
